@@ -49,6 +49,10 @@
 Then, specific to each tree in the food forest, we can also add
 
 ## Tree Care Information
+
+### Location notes
+- Planted in Field 1, GPS co-ordinates
+
 ### Pruning notes
 - ie., pruning dates, percentage of pruning, notes for next year
 
