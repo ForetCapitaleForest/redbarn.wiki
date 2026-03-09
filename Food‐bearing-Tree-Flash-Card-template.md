@@ -1,14 +1,6 @@
-## Fruit Traits
-### Recommended Use 
-- ie., Fresh eating, canning, freezing
+# Cultivar Name
 
-### Fruit Size
-
-### Storage
-- ie. Keeps 2-3 weeks in the fridge
-
-### Harvest
-- i.e., August - Late
+Insert image here
 
 ## Tree Traits
 ### Canadian Hardiness Zone
@@ -32,6 +24,19 @@
 
 ### Overall Disease Resistance Rating*
 - *this rating is combined with our experience growing in our test orchards combined with already available information on the cultivar.
+
+## Fruit Traits
+### Recommended Use 
+- ie., Fresh eating, canning, freezing
+
+### Fruit Size
+
+### Storage
+- ie. Keeps 2-3 weeks in the fridge
+
+### Harvest
+- i.e., August - Late
+
 
 ## Fun Facts
 
